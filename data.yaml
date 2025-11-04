@@ -1,0 +1,5 @@
+train: C:/Users/shard/OneDrive/Desktop/ERICR Robotics/dataset/images/train
+val: C:/Users/shard/OneDrive/Desktop/ERICR Robotics/dataset/images/val
+
+nc: 3
+names: ['cone', 'barrier', 'stop_sign']
